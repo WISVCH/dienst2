@@ -1,4 +1,4 @@
-FROM node:24-bookworm AS node
+FROM node:24-bookworm@sha256:9a870218441ce75f25e49dff2ab2a8eefd47004b77da810b4b51986adf4cffcc AS node
 
 WORKDIR /src
 # Node 24 still provides Corepack's Yarn shims; Node 25+ does not. Remove the
@@ -8,7 +8,7 @@ RUN rm -f /usr/local/bin/yarn /usr/local/bin/yarnpkg \
 COPY . /src
 RUN yarn install --frozen-lockfile --flat
 
-FROM python:3.15
+FROM python:3.15@sha256:05b4c03bc012030c217aa4bcdb7bcb67f24e99701bb3ec73b365d0dd0e1f4d2d
 
 RUN mkdir -p /srv
 WORKDIR /srv
