@@ -22,7 +22,7 @@ services:
     env_file: ../dev.env
 
   postgres:
-    image: postgres:15.20
+    image: postgres:15.20@sha256:dc4093953f104054d485ef4829eb20b7e72d7aec8851de75408333d4002f9dcd
     restart: unless-stopped
     volumes:
       - postgres-data:/var/lib/postgresql/data
