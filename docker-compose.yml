@@ -14,7 +14,7 @@ services:
     volumes:
       - .:/srv:cached
   postgres:
-    image: postgres:15.20
+    image: postgres:15.20@sha256:5d4ebd8c2a83b1322d09de54bbc5cf9aa452dad0437209204f6410603599b538
     ports:
       - 127.0.0.1:5432:5432
     environment:

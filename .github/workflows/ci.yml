@@ -39,7 +39,7 @@ jobs:
       GOOGLE_IAP_AUDIENCE: /projects/966138216790/apps/wisvch
     services:
       postgres:
-        image: postgres:15.20
+        image: postgres:15.20@sha256:5d4ebd8c2a83b1322d09de54bbc5cf9aa452dad0437209204f6410603599b538
         env:
           POSTGRES_USER: postgres
           POSTGRES_PASSWORD: postgres
